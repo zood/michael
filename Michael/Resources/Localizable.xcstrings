@@ -1,0 +1,2140 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%lld%%": {
+      "shouldTranslate": false
+    },
+    "%lldh": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lldh"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%lldsa"
+          }
+        }
+      }
+    },
+    "%lldm": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lldm"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%llddk"
+          }
+        }
+      }
+    },
+    "%llds": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%llds"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%lldsn"
+          }
+        }
+      }
+    },
+    "Add friend": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавить друга"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arkadaş ekle"
+          }
+        }
+      }
+    },
+    "Add friends": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавить друзей"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Arkadaş ekle"
+          }
+        }
+      }
+    },
+    "Add time": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Добавить время"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Süre ekle"
+          }
+        }
+      }
+    },
+    "An unknown error occurred while attempting to restore your profile.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неизвестная ошибка при попытке восстановления вашего профиля."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Profiliniz geri yüklenirken bilinmeyen bir hata oluştu."
+          }
+        }
+      }
+    },
+    "And your password?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "И ваш пароль?"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şifreniz nedir?"
+          }
+        }
+      }
+    },
+    "Are you sure you want to log out?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вы действительно хотите выйти?"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çıkış yapmak istediğinizden emin misiniz?"
+          }
+        }
+      }
+    },
+    "Back": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Назад"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geri"
+          }
+        }
+      }
+    },
+    "Background location permission needed": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Требуется разрешение на доступ к вашему местоположению в фоновом режиме"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Arka planda konum izni gerekli"
+          }
+        }
+      }
+    },
+    "Background permission": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Фоновое разрешение"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Arka plan izni"
+          }
+        }
+      }
+    },
+    "Built with ❤️ in Thousand Oaks": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Создано с ❤️ в Таузанд-Окс (англ. Thousand Oaks)"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Thousand Oaks'ta ❤️ ile yapıldı"
+          }
+        }
+      }
+    },
+    "Camera": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Камера"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kamera"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отмена"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İptal"
+          }
+        }
+      }
+    },
+    "Clear": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Очистить"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Temizle"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Закрыть"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kapat"
+          }
+        }
+      }
+    },
+    "Confirm password": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подтвердить пароль"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şifreyi onayla"
+          }
+        }
+      }
+    },
+    "Copy link": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Копировать ссылку"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bağlantıyı kopyala"
+          }
+        }
+      }
+    },
+    "Dark": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тёмная"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Koyu"
+          }
+        }
+      }
+    },
+    "Debug log": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Журнал отладки"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hata ayıklama günlüğü"
+          }
+        }
+      }
+    },
+    "Delete account": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Удалить аккаунт"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hesabı sil"
+          }
+        }
+      }
+    },
+    "Delete your account?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Удалить ваш аккаунт?"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hesabınız silinsin mi?"
+          }
+        }
+      }
+    },
+    "Deleting your account and its backup from the Zood servers": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Удаляем ваш аккаунт и его резервную копию с серверов Zood"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hesabınız ve yedeği Zood sunucularından siliniyor"
+          }
+        }
+      }
+    },
+    "Deleting your account…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Удаление аккаунта…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hesabınız siliniyor…"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Готово"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamam"
+          }
+        }
+      }
+    },
+    "Email (optional)": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Эл. почта (необязательно)"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "e-posta (isteğe bağlı)"
+          }
+        }
+      }
+    },
+    "Error": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ошибка"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hata"
+          }
+        }
+      }
+    },
+    "Error changing sharing. Try again.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Не удалось изменить доступ. Попробуйте ещё раз."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Paylaşım değiştirilemedi. Tekrar deneyin."
+          }
+        }
+      }
+    },
+    "Error enabling sharing. Try again.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ошибка при включении доступа. Попробуйте снова."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Paylaşım etkinleştirilirken hata oluştu. Tekrar deneyin."
+          }
+        }
+      }
+    },
+    "Fix": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Исправить"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Düzelt"
+          }
+        }
+      }
+    },
+    "Friends": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Друзья"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arkadaşlar"
+          }
+        }
+      }
+    },
+    "If you wish to verify the security of your encryption with %@, compare the number below with the number on their device.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Если вы хотите проверить безопасность шифрования с %@, сравните число ниже с числом на его устройстве."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%@ ile şifrelemenizin güvenliğini doğrulamak isterseniz, aşağıdaki numarayı onun cihazındaki numarayla karşılaştırın."
+          }
+        }
+      }
+    },
+    "In order to periodically share your location with your friends (only), Zood needs permission to access your location while in the background.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Чтобы периодически делиться вашим местоположением с друзьями (и только с ними), Zood нужно разрешение на доступ к вашему местоположению в фоновом режиме."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Konumunuzu düzenli olarak (yalnızca) arkadaşlarınızla paylaşabilmek için Zood'un arka planda konumunuza erişme iznine ihtiyacı var."
+          }
+        }
+      }
+    },
+    "Incorrect username or password": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Неверное имя пользователя или пароль"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kullanıcı adı veya şifre hatalı"
+          }
+        }
+      }
+    },
+    "Install Zood Location so we can securely share our location with each other. https://www.zood.xyz": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установите Zood Локатор и тогда, мы можем безопасно делиться вашим местоположением друг с другом https://www.zood.xyz"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Konumlarımızı birbirimizle güvenle paylaşabilmemiz için Zood Konum'u yükle. https://www.zood.xyz"
+          }
+        }
+      }
+    },
+    "Invalid address": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Адрес недействителен"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geçersiz adres"
+          }
+        }
+      }
+    },
+    "Invalid characters. Use a–z and 0–9": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неверные символы. Используйте a–z и/или 0–9"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geçersiz karakterler. a–z ve 0–9 kullanın"
+          }
+        }
+      }
+    },
+    "Invite a friend": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пригласить друга"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir arkadaş davet et"
+          }
+        }
+      }
+    },
+    "Invite your family and friends to Zood, and build a list of the people you trust the most.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пригласите вашу семью и друзей в Zood и создайте список людей которым вы доверяете больше всего."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ailenizi ve arkadaşlarınızı Zood'a davet edin ve en çok güvendiğiniz kişilerin listesini oluşturun."
+          }
+        }
+      }
+    },
+    "Keep track of each other by sharing and requesting location with one another.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отслеживайте друг друга, делитесь информацией и запрашивайте местоположение друг у друга."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Birbirinizle konum paylaşıp konum isteyerek birbirinizden haberdar olun."
+          }
+        }
+      }
+    },
+    "Licenses": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Лицензии"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lisanslar"
+          }
+        }
+      }
+    },
+    "Light": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Светлая"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Açık"
+          }
+        }
+      }
+    },
+    "Link copied to clipboard": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ссылка скопирована"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bağlantı panoya kopyalandı"
+          }
+        }
+      }
+    },
+    "Location permission needed": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Требуется доступ к местоположению"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Konum izni gerekli"
+          }
+        }
+      }
+    },
+    "Log out": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выйти"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çıkış yap"
+          }
+        }
+      }
+    },
+    "Login failed": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вход не удался"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giriş başarısız"
+          }
+        }
+      }
+    },
+    "More": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ещё"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Diğer"
+          }
+        }
+      }
+    },
+    "Move and scale the photo to crop your avatar.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Переместите и масштабируйте фото, чтобы обрезать аватар."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Avatarınızı kırpmak için fotoğrafı taşıyın ve boyutlandırın."
+          }
+        }
+      }
+    },
+    "My location": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Моё местоположение"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konumum"
+          }
+        }
+      }
+    },
+    "Network error": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ошибка сети"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ağ hatası"
+          }
+        }
+      }
+    },
+    "Next": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Далее"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonraki"
+          }
+        }
+      }
+    },
+    "No such user": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Пользователь не найден"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Böyle bir kullanıcı yok"
+          }
+        }
+      }
+    },
+    "Not sharing with you": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Не делится с вами"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sizinle paylaşmıyor"
+          }
+        }
+      }
+    },
+    "Now": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сейчас"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şimdi"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ок"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamam"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Откл"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kapalı"
+          }
+        }
+      }
+    },
+    "One more thing!": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ещё одна вещь!"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bir şey daha!"
+          }
+        }
+      }
+    },
+    "Our Zood Location safety number:\n%@": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Наш ключ безопасности Zood Локатор:\n%@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zood Konum güvenlik numaramız:\n%@"
+          }
+        }
+      }
+    },
+    "Page %lld of %lld": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Страница %lld из %lld"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sayfa %lld / %lld"
+          }
+        }
+      }
+    },
+    "Password": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пароль"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şifre"
+          }
+        }
+      }
+    },
+    "Permission request": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Запрос разрешения"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "İzin isteği"
+          }
+        }
+      }
+    },
+    "Photos": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фотографии"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotoğraflar"
+          }
+        }
+      }
+    },
+    "Pick avatar image": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Выберите изображение для аватара"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Avatar resmi seçin"
+          }
+        }
+      }
+    },
+    "Privacy policy": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Политика конфиденциальности"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gizlilik Politikası"
+          }
+        }
+      }
+    },
+    "Refresh": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обновить"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Yenile"
+          }
+        }
+      }
+    },
+    "Register": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Зарегистрироваться"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kayıt ol"
+          }
+        }
+      }
+    },
+    "Remove": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kaldır"
+          }
+        }
+      }
+    },
+    "Remove friend": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить друга"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arkadaşı kaldır"
+          }
+        }
+      }
+    },
+    "Remove friend?": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить друга?"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Arkadaş kaldırılsın mı?"
+          }
+        }
+      }
+    },
+    "Remove time": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Убрать время"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Süre azalt"
+          }
+        }
+      }
+    },
+    "Reticulating primes…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reticulating primes…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Asal sayılar hesaplanıyor…"
+          }
+        }
+      }
+    },
+    "Safe and secure": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Безопасно и надежно"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Güvenli ve emniyetli"
+          }
+        }
+      }
+    },
+    "Safety number": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ключ безопасности"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Güvenlik numarası"
+          }
+        }
+      }
+    },
+    "Send location…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Отправить местоположение…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konum gönder…"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройки"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarlar"
+          }
+        }
+      }
+    },
+    "Share link": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поделиться ссылкой"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bağlantıyı paylaş"
+          }
+        }
+      }
+    },
+    "Share location": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поделиться местоположением"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Konum paylaş"
+          }
+        }
+      }
+    },
+    "Share your location with a new friend": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поделиться вашим местоположением с новым другом"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Konumunuzu yeni bir arkadaşla paylaşın"
+          }
+        }
+      }
+    },
+    "Sharing": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поделиться"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paylaşılıyor"
+          }
+        }
+      }
+    },
+    "Show password": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Показать пароль"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Şifreyi göster"
+          }
+        }
+      }
+    },
+    "Sign in": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Войти"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giriş yap"
+          }
+        }
+      }
+    },
+    "Sign in or register a new account to get started.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Войдите или зарегистрируйте новый аккаунт чтобы начать."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Başlamak için giriş yapın veya yeni bir hesap oluşturun."
+          }
+        }
+      }
+    },
+    "Start": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Старт"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başla"
+          }
+        }
+      }
+    },
+    "System default": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Как в системе"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistem varsayılanı"
+          }
+        }
+      }
+    },
+    "Tap to change avatar": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Коснитесь для изменения аватарки"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Avatarı değiştirmek için dokunun"
+          }
+        }
+      }
+    },
+    "Telling your friends that you've stopped sharing your location": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сообщаем друзьям, что вы перестали делиться местоположением"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Arkadaşlarınıza konumunuzu paylaşmayı bıraktığınız bildiriliyor"
+          }
+        }
+      }
+    },
+    "Temporarily share your location with someone that doesn't have Zood Location by sending them a link.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Временно поделитесь местоположением с тем, у кого нет Zood Локатор, отправив ему ссылку."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zood Konum'u olmayan birine bağlantı göndererek konumunuzu geçici olarak paylaşın."
+          }
+        }
+      }
+    },
+    "That username has already been taken.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Это имя пользователя кем то уже выбрано."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu kullanıcı adı zaten alınmış."
+          }
+        }
+      }
+    },
+    "The Zood servers aren't responding. Trying again…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Серверы Zood не отвечают. Повторяем попытку…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zood sunucuları yanıt vermiyor. Yeniden deneniyor…"
+          }
+        }
+      }
+    },
+    "The Zood servers wouldn't delete the account: %@": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Серверы Zood отказались удалить аккаунт: %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zood sunucuları hesabı silmeyi reddetti: %@"
+          }
+        }
+      }
+    },
+    "The account couldn't be deleted.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Не удалось удалить аккаунт."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hesap silinemedi."
+          }
+        }
+      }
+    },
+    "The avatar couldn't be saved.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Не удалось сохранить аватар."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Avatar kaydedilemedi."
+          }
+        }
+      }
+    },
+    "The friend couldn't be removed. Try again.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Не удалось удалить друга. Попробуйте ещё раз."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Arkadaş kaldırılamadı. Tekrar deneyin."
+          }
+        }
+      }
+    },
+    "The password hash algorithm on your account isn't one this version of Zood Location knows about. Make sure you have the latest version, then try again.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Алгоритм хэширования паролей в вашей учетной записи не является тем, о котором знает эта версия Zood Location. Убедитесь, что у вас есть последняя версия, а затем повторите попытку."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hesabınızdaki parola karma algoritması, Zood Location'ın bu sürümünün tanıdığı bir algoritma değil. En son sürümü kullandığınızdan emin olun ve tekrar deneyin."
+          }
+        }
+      }
+    },
+    "The passwords don't match": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Пароли не совпадают"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şifreler eşleşmiyor"
+          }
+        }
+      }
+    },
+    "The photo couldn't be loaded.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Не удалось загрузить фото."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Fotoğraf yüklenemedi."
+          }
+        }
+      }
+    },
+    "The timed share couldn't be started.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Не удалось начать временный доступ."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Süreli paylaşım başlatılamadı."
+          }
+        }
+      }
+    },
+    "Theme": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тема"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tema"
+          }
+        }
+      }
+    },
+    "There was an unexpected error while trying to complete the login.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Произошла ошибка во время попытки входа."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Giriş tamamlanmaya çalışılırken beklenmeyen bir hata oluştu."
+          }
+        }
+      }
+    },
+    "Time left: %@": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Осталось: %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kalan süre: %@"
+          }
+        }
+      }
+    },
+    "Timed share": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Делиться по времени"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zamanlanmış paylaşım"
+          }
+        }
+      }
+    },
+    "Timed sharing": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Временно делиться"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Süreli paylaşım"
+          }
+        }
+      }
+    },
+    "Too long": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Слишком длинное"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Çok uzun"
+          }
+        }
+      }
+    },
+    "Too short": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Слишком короткое"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çok kısa"
+          }
+        }
+      }
+    },
+    "Unable to connect to Zood servers": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удается подключиться к серверам Zood"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zood sunucularına bağlanılamıyor"
+          }
+        }
+      }
+    },
+    "Unexpected error": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неожиданная ошибка"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beklenmeyen hata"
+          }
+        }
+      }
+    },
+    "Unknown username": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неизвестное имя пользователя"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilinmeyen kullanıcı adı"
+          }
+        }
+      }
+    },
+    "Update needed": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Требуется обновление"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Güncelleme gerekli"
+          }
+        }
+      }
+    },
+    "User found": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Пользователь найден"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kullanıcı bulundu"
+          }
+        }
+      }
+    },
+    "Username": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Имя пользователя"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kullanıcı adı"
+          }
+        }
+      }
+    },
+    "Username missing": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отсутствует имя пользователя"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kullanıcı adı eksik"
+          }
+        }
+      }
+    },
+    "Username, please": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Имя пользователя, пожалуйста"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lütfen kullanıcı adınızı girin"
+          }
+        }
+      }
+    },
+    "Using end-to-end encryption your location is always protected, and we at Zood can't even see where you are.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Используя сквозное шифрование, ваше местоположение всегда защищено, и мы в Zood даже не можем видеть, где вы находитесь."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Uçtan uca şifreleme sayesinde konumunuz her zaman korunur; Zood olarak biz bile nerede olduğunuzu göremeyiz."
+          }
+        }
+      }
+    },
+    "Version": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Версия"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sürüm"
+          }
+        }
+      }
+    },
+    "View safety number": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Посмотреть ключ безопасности"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Güvenlik numarasını görüntüle"
+          }
+        }
+      }
+    },
+    "Wait %lld min": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ждите %lld мин"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%lld dk bekleyin"
+          }
+        }
+      }
+    },
+    "Waiting for an internet connection…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ожидание подключения к интернету…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "İnternet bağlantısı bekleniyor…"
+          }
+        }
+      }
+    },
+    "Waiting for location…": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ожидание местоположения…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Konum bekleniyor…"
+          }
+        }
+      }
+    },
+    "We couldn't log you in (unable to unwrap symmetric key).": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Мы не смогли выполнить вход (не удалось расшифровать симметричный ключ)."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Oturumunuz açılamadı (simetrik anahtar çözülemedi)."
+          }
+        }
+      }
+    },
+    "We need you to give Zood Location permission to access your location in the background. Only people you choose to share with can see where you are.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нам нужно, чтобы вы дали разрешение Zood Локатор на доступ к вашему местоположению в фоновом режиме. Только люди, с которыми вы решили поделиться, могут видеть, где вы находитесь."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zood Konum'a arka planda konumunuza erişme izni vermeniz gerekiyor. Nerede olduğunuzu yalnızca paylaşmayı seçtiğiniz kişiler görebilir."
+          }
+        }
+      }
+    },
+    "Welcome back! We missed you.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добро пожаловать! Мы скучали по вам."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekrar hoş geldiniz! Sizi özledik."
+          }
+        }
+      }
+    },
+    "Welcome to Zood Location": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Добро пожаловать в Zood Локатор"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zood Konum'a hoş geldiniz"
+          }
+        }
+      }
+    },
+    "You will not be able to see their location, and they won't be able to see yours. If you want to temporarily prevent them from seeing your location, simply toggle the sharing switch instead.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Вы не сможете видеть его местоположение, а он — ваше. Если вы хотите временно скрыть от него своё местоположение, просто выключите переключатель доступа."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Onun konumunu göremeyecek, o da sizinkini göremeyecek. Konumunuzu geçici olarak gizlemek istiyorsanız bunun yerine paylaşım anahtarını kapatın."
+          }
+        }
+      }
+    },
+    "Your account has been deleted.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ваш аккаунт удалён."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hesabınız silindi."
+          }
+        }
+      }
+    },
+    "Your account information is encrypted on your phone and backed up to our servers. Your information won't (and can't) be sold to anybody.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Информация о вашей учетной записи зашифрована на вашем телефоне и скопирована на наши серверы. Ваша информация не будет (и не может быть) продана кому-либо."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hesap bilgileriniz telefonunuzda şifrelenir ve sunucularımıza yedeklenir. Bilgileriniz hiç kimseye satılmayacak (ve satılamaz)."
+          }
+        }
+      }
+    },
+    "Your account was saved by a newer version of Zood Location. Update the app, then sign in again.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ваш аккаунт был сохранён более новой версией Zood Локатор. Обновите приложение и войдите снова."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hesabınız Zood Konum'un daha yeni bir sürümüyle kaydedilmiş. Uygulamayı güncelleyip tekrar giriş yapın."
+          }
+        }
+      }
+    },
+    "Your friends will stop seeing your location, and your account and its backup will be deleted from the Zood servers. This can't be undone.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Друзья перестанут видеть ваше местоположение, а ваш аккаунт и его резервная копия будут удалены с серверов Zood. Это действие нельзя отменить."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Arkadaşlarınız konumunuzu artık göremeyecek; hesabınız ve yedeği Zood sunucularından silinecek. Bu işlem geri alınamaz."
+          }
+        }
+      }
+    },
+    "Your session expired. Sign in again to keep sharing your location.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Срок действия сеанса истёк. Войдите снова, чтобы продолжать делиться местоположением."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Oturumunuzun süresi doldu. Konumunuzu paylaşmaya devam etmek için tekrar giriş yapın."
+          }
+        }
+      }
+    },
+    "Zood Location can't open its data.\n\n%@": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zood Локатор не может открыть свои данные.\n\n%@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zood Konum verilerini açamıyor.\n\n%@"
+          }
+        }
+      }
+    },
+    "Zood Location couldn't reach the Zood servers. Check your internet connection and try again.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zood Локатор не может связаться с серверами Zood. Проверьте подключение к интернету и попробуйте ещё раз."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zood Konum, Zood sunucularına ulaşamadı. İnternet bağlantınızı kontrol edip tekrar deneyin."
+          }
+        }
+      }
+    },
+    "Zood needs permission to access your location while in the background in order to share it with your friends (only). In Settings, set Location to Always.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zood нужно разрешение на доступ к местоположению в фоновом режиме, чтобы делиться им с друзьями (и только с ними). В Настройках выберите для геопозиции «Всегда»."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Konumunuzu (yalnızca) arkadaşlarınızla paylaşabilmek için Zood'un arka planda konumunuza erişme iznine ihtiyacı var. Ayarlar'da Konum'u Her Zaman olarak ayarlayın."
+          }
+        }
+      }
+    },
+    "Zood wouldn't be possible without open source libraries. Tap any of the libraries above to view their license.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zood был бы невозможен без библиотек с открытым исходным кодом. Коснитесь любой библиотеки выше, чтобы посмотреть её лицензию."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zood, açık kaynak kütüphaneler olmadan mümkün olmazdı. Lisansını görmek için yukarıdaki kütüphanelerden birine dokunun."
+          }
+        }
+      }
+    },
+    "•": {
+      "shouldTranslate": false
+    }
+  },
+  "version": "1.0"
+}

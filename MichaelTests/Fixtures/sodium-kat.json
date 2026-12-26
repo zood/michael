@@ -1,0 +1,56 @@
+{
+"libsodium_version": "1.0.20",
+"pwhash": [
+  {
+    "name": "zood_sensitive_ascii",
+    "password": "636f727265637420686f727365206261747465727920737461706c65",
+    "salt": "000102030405060708090a0b0c0d0e0f",
+    "algorithm": 2,
+    "operations_limit": 30,
+    "memory_limit": 67108864,
+    "key": "e76384ebfb50599e1a55f95838fa90054af51c2e767797b25aac11112c5a0599"
+  },
+  {
+    "name": "zood_sensitive_non_ascii",
+    "password": "70c3a47373776fcc88726420f09f9490",
+    "salt": "000102030405060708090a0b0c0d0e0f",
+    "algorithm": 2,
+    "operations_limit": 30,
+    "memory_limit": 67108864,
+    "key": "b977adb7033f92e99525f34ec49554c4b70c7d2d432e8c173c84001740c6bde1"
+  },
+  {
+    "name": "argon2id_interactive",
+    "password": "68756e7465723232",
+    "salt": "000102030405060708090a0b0c0d0e0f",
+    "algorithm": 2,
+    "operations_limit": 2,
+    "memory_limit": 67108864,
+    "key": "f370c1712792050d94c39a3e32d84ea4ace31ee78fc1202e57e5566f9f6a1a9e"
+  },
+  {
+    "name": "argon2i_interactive",
+    "password": "68756e7465723232",
+    "salt": "000102030405060708090a0b0c0d0e0f",
+    "algorithm": 1,
+    "operations_limit": 4,
+    "memory_limit": 33554432,
+    "key": "b8cb9b766e9cbbde83f3e6d4553f69c808b14ddab329fb50caf085b757726797"
+  }
+],
+"secretbox": {
+    "key": "101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f",
+    "nonce": "404142434445464748494a4b4c4d4e4f5051525354555657",
+    "message": "7b2274797065223a226c6f636174696f6e5f696e666f222c226c61746974756465223a33342e31377d",
+    "cipher_text": "e2ae9e62d464ba51c099121b5fb3479921323ca1b7adf7c8e2527757c67e2e25e90df4348a0c01273ab078366e0e36df1602e7069c761b94f8"
+},
+"box": {
+    "sender_public_key": "e240f142b821efa128c8a1b1ee98c5c2d0d6186429edeedd3cccde89f7bf754a",
+    "sender_secret_key": "db37bddf3a71712960db96d3a4bdc43ea7d7ebb89680c0d374d27733cfe9bccc",
+    "receiver_public_key": "3de70cb2b9bb0bda3873d13e8a7cf4ea870dabeb296caa1dfce0a5f411c8d234",
+    "receiver_secret_key": "c59c1cd72097760101ae219a64a71cd7d7af5146e44e427c6692245783e5f27a",
+    "nonce": "a0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7",
+    "message": "7b2274797065223a226176617461725f72657175657374227d",
+    "cipher_text": "c45ba9d029d0ff08cd2086b784816e34c62e976131d8d0e992d7ee6266b389eca850eb69f1529af014"
+}
+}
